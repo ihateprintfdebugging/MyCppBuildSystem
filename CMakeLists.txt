@@ -45,7 +45,7 @@ endif()
 
 # Compiler-specific configuration (MSVC)
 if(MSVC)
-    # /wd4251 and /wd4275 suppress common DLL export warnings for STL/Boost objects
+    # /wd4251 and /wd4275 suppress common DLL export warnings for exported class objects
     add_compile_options(/wd4251 /wd4275)
 endif()
 
@@ -127,7 +127,6 @@ if(TEST_SOURCES)
         target_link_libraries(unit_tests PRIVATE MyCoreLib)
     endif()
 
-    # If using GoogleTest or CTest discovery:
-    # include(GoogleTest)
-    # gtest_discover_tests(unit_tests)
+    # If using test framework discovery (e.g. CTest):
+    # include(CTest)
 endif()

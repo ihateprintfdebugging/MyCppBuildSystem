@@ -36,7 +36,7 @@ MyProject/
 │   ├── main.cpp           <-- Application entry point
 │   └── core.cpp           <-- Your source files
 ├── tests/
-│   └── main.cpp           <-- GoogleTest unit test files
+│   └── main.cpp           <-- Unit test files
 ├── CMakeLists.txt         <-- Main CMake configuration script
 ├── CMakePresets.json      <-- Pre-configured build & configure presets
 ├── vcpkg.json             <-- Dependency manifest file
@@ -106,12 +106,12 @@ Here is the template `vcpkg.json` configuration:
    - Web Search: Search online for the open-source C++ vcpkg package catalog.
    - Command Line: Run `vcpkg search <library-name>` in your terminal.
 2. **Add to `vcpkg.json`**:
-   - Replace `"package-name-1"` with the exact package name found in vcpkg (e.g. `"fmt"`, `"nlohmann-json"`, `"boost-asio"`, `"sfml"`).
+   - Replace `"package-name-1"` with the exact package name found in vcpkg (e.g. `"dependency-name-1"`).
    - If a package supports features, add it as an object:
      ```json
      {
-       "name": "drogon",
-       "features": ["sqlite3", "orm"]
+       "name": "package-name-with-features",
+       "features": ["feature-1", "feature-2"]
      }
      ```
 3. **Import in `CMakeLists.txt`**:
@@ -289,7 +289,7 @@ Open the project directory in VSCode (`File > Open Folder...`).
 
 ### Step 6: Running Tests
 - Open the **Testing** tab in VSCode activity bar (`Ctrl+Shift+T`).
-- Click **Run All Tests** to execute unit tests discovered by GoogleTest.
+- Click **Run All Tests** to execute unit tests registered with CTest.
 
 ---
 
