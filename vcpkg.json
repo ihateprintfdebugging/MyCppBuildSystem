@@ -1,0 +1,9 @@
+{
+  "name": "my-cpp-project",
+  "version": "1.0.0",
+  "description": "General C++ build system template (vcpkg manifest mode)",
+  "dependencies": [
+    "package-name-1",
+    "package-name-2"
+  ]
+}
